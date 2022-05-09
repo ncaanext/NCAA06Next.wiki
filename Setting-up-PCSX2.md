@@ -1,0 +1,1 @@
+This will be a guide to setting up PCSX2
