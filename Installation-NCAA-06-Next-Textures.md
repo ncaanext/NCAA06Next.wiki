@@ -28,7 +28,7 @@ In your PCSX2 folder , navigate to 'textures/SLUS-21214/alternate_replacements'.
 ***
 
 
-## Install Tutorial
+## Install Tutorial Video
 
 As of v4, download the source code zip from the release page and extract its contents into your pcsx2 folder.
 
