@@ -22,7 +22,7 @@ Download Any Burn. It's a free ISO file maker and CD/DVD Burning software!
 
 3. The ISO's file tree will now open. Double-click on DATA folder.
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhftNUEmZMKRc1JG6WeAUGeVGKV1q_SS4Lv2pkZztJIiyy8PWVypWvuMcvGbnr6CeL9KuYEMobeObrn9cS0o7tZuCWSmUkQ46Oy7cjSa73t6Igdo540y1bee2wrvzcEq58rZ7t7FTj9F-DbNElpBjZ4K1P8TlNpm1wHtPqN27CqAQQopzd243iwC66V/s692/4-choose-template.png)
+![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjLqYyk7KiTfupZiRrWehAUd-CrqW9q9DUemejDDIKLwFqqh704Vm7I6uZQ8iQx7wNUc1UFNkfygySVTJUtnTMw5dRyFqPZg0cldg7po7oAymPDesjoz9OvoalB7zToAITp6ik38Dn2-j3zzbbAethNkVwX-K7P8KJXVmkCbja3Y85COD4-ktMYYD5g/s695/3-data.png)
 
 4. Press ADD at the top, and locate the Template.dat file in the NCAA NEXT folder. This Template.dat is located in /NEXT-DYNASTY-MOD/Auto Method/.
 
