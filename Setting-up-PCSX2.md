@@ -1,6 +1,6 @@
 This will be a guide to setting up PCSX2
 
-#Enabling Texture Mods
+# Enabling Texture Mods
 
 In PCSX 1.7 or higher, go to Graphics Settings, and then the Advanced Tab.
 
