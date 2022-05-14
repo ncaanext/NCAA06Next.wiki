@@ -1,34 +1,48 @@
 This method creates a modified NCAA 06 Football ISO file for using this specific Dynasty Mod.
 
-## Software Tools
+NCAA Football 06 - NEXT
+Dynasty Modification for 2021 Season
 
-To start, you will need to download an Disc Burning tool. I prefer this free software called ImgBurn. 
+This method creates a modified NCAA 06 Football ISO file for using this specific Dynasty Mod.
 
-https://www.imgburn.com/index.php?act=download
+## Tools:
+Any Burn: https://anyburn.com/
 
-## Installation
+Download Any Burn. It's a free ISO file maker and CD/DVD Burning software!
 
-1. Find your NCAA 06 ISO file and double click it in Windows. This will create a new virtual drive.
+## Creating Patched ISO Game File
 
-2. Create a new folder anywhere on your computer, and call it "NCAA06" or whatever you like.
+1. Open **Any Burn**, and choose EDIT IMAGE FILE
 
-3. Open the new Virtual Disc drive. Copy the entire contents into the NCAA06 folder created in Step 2.
+![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVJoMy-Sbdw9c8iRUotKkj-4k3q0QB9XyQjZWrGBbro8lbnzqmIp3-QKKYe9PjQrlfszObWlApURxQvGGDJ0OHtApPsNk5x3YyeGm2WpsbcPIL-hRH85uAUtQVbCn3hKaTiMHqGHVo0OqC71CVdvwMRNb5Fny7c74q0R3OfbF3NJhJPnWFj_JkIesm/s701/1-edit-image.png)
 
-4. In the same directory as this readme file, go to the Auto Method folder.
+2. Locate and choose the existing NCAA Football 06 ISO file, and click NEXT.
 
-5. Inside this folder is a file called Template.dat. Copy it into the "NCAA06/DATA/" folder. This will override the existing Template.dat file.
+![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnSwCaoCFvxAN9vqmBmZkr_Yev4P-zsjiJvh-YDEy5BAZ5_fx2_wzygWRLVfBQeymiZyzf3K_1nxhj3PIcdmmIZ1lLTCChVa8pexUwU9zxga6VYj2hLt-CSaHdze6wInwqc0KeDLVBnnDCkxbQZ2DK7i24XhWEKluc8HhSD1-OmLETavOX10vFgvvh/s853/2-select-old-iso.png)
 
-6. Now open ImgBurn.
+3. The ISO's file tree will now open. Double-click on DATA folder.
 
-7. Click CREATE IMAGE FROM FILES/FOLDERS on the middle-right side.
+![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhftNUEmZMKRc1JG6WeAUGeVGKV1q_SS4Lv2pkZztJIiyy8PWVypWvuMcvGbnr6CeL9KuYEMobeObrn9cS0o7tZuCWSmUkQ46Oy7cjSa73t6Igdo540y1bee2wrvzcEq58rZ7t7FTj9F-DbNElpBjZ4K1P8TlNpm1wHtPqN27CqAQQopzd243iwC66V/s692/4-choose-template.png)
 
-8. On the left hand side, click the folder search icon ("Browse for a Folder") and select the NCAA06 root folder.
+4. Press ADD at the top, and locate the Template.dat file in the NCAA NEXT folder. This Template.dat is located in /NEXT-DYNASTY-MOD/Auto Method/.
 
-9. Click the Create ISO icon at the bottom left. Its the icon that looks like a folder pointing to a CD image.
+![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhftNUEmZMKRc1JG6WeAUGeVGKV1q_SS4Lv2pkZztJIiyy8PWVypWvuMcvGbnr6CeL9KuYEMobeObrn9cS0o7tZuCWSmUkQ46Oy7cjSa73t6Igdo540y1bee2wrvzcEq58rZ7t7FTj9F-DbNElpBjZ4K1P8TlNpm1wHtPqN27CqAQQopzd243iwC66V/s692/4-choose-template.png)
 
-10. Click through the prompts, choose a name for the ISO, and wait for the app to create a new ISO file.
+5. Add this Template.dat file, and choose YES to override the existing file.
 
-11. Now you can start PCSX2 with the new ISO created!
+![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgd2Mz5qPI-l9zpW2OeHQCSboDKJENLRX0fjYWKuAz-9wJFOxDzGjPtBcDMMHZvK8MG0TKWIkA2uzLO3KPiF4O_LAA9yLkPpU5lbv1kC0exs-wwFLTLyC7_0oKZRoJhmiYuCrmbwhbXij2tHBzGnqeYEGngbwJpqZMTRMRxChlqMhwSefkmKqEeh_6W/s456/4a-override.png)
+
+6. Press NEXT, and then choose the Image File Name you want to create. I call mine, NCAA06-Mod.iso.
+
+![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhF9W7H30aFP_Li0UVH4BM-Wj3qXlNHEFZERchijSpj1Sw8kvSBc2hrRYQ-oWY_TGuFMOYfoEw3jhDK1YfbEu3RwxXUOxf4Tjg5pXKTUdjb23odTeCxnE2V5tmwUXCqophb-t_64Gxm0Rk04e5P1TzZI8IRe9h6IGMvimcuAN9YlsdAlo5O1I2NC1mt/s699/5-Create.png)
+
+7. Press CREATE and let it do its magic.
+
+![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgOd7iY5lCpSvTUvgu0XvLMDdDHphs9_nQgJgazxU7RMlXkOENxdX0gHQS6r8lQlbDO1aBcbpujAQUCzdpY3_2nrzsvp2JeBfNjlyXD3qvR7Im98ArXKCuTuLevQ-EDYC5hw9JPvzLd1mdOPR8TqxWgzsOYEPPQdLA6Qi8f_m3qnMqFMn5GN44WHwOv/s696/6-create.png)
+
+8. In PCSX2, load this newly created ISO image when using the Dynasty Mod saves.
+
+
 
 
 ## In-Game Setup Instructions:
