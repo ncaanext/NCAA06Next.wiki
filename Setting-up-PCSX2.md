@@ -14,4 +14,4 @@ Make sure to check LOAD TEXTURES at a minimum to load the texture packs.
 
 ![](https://media.discordapp.net/attachments/943863034378616912/974877104804098058/unknown.png)
 
-
+Also, in the main Graphics settings tab, disable **Mipmapping**.
