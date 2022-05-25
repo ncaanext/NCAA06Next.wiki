@@ -1,4 +1,4 @@
-**THIS METHOD MAY NOT WORK. Please go to IMG BURN method page for most reliable method.**
+**THIS METHOD MAY NOT WORK. Please go to [IMG BURN method page](https://github.com/h4wduk3n/NCAA06Next/wiki/Setup-Patched-ISO-using-IMGBURN-for-Dynasty-Mod) for most reliable method.**
 
 This method creates a modified NCAA 06 Football ISO file for using this specific Dynasty Mod.
 
