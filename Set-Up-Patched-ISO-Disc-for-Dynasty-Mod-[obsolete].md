@@ -1,3 +1,5 @@
+**THIS METHOD MAY NOT WORK. Please go to IMG BURN method page for most reliable method.**
+
 This method creates a modified NCAA 06 Football ISO file for using this specific Dynasty Mod.
 
 NCAA Football 06 - NEXT
