@@ -8,7 +8,8 @@ http://www.csclub.uwaterloo.ca:11068/mymc/
 
 PS2 Save Builder 0.8X
 
-https://www.psx-place.com/resources/ps2-save-builder-by-vector.665/ Alternate Link: https://www.ps2savetools.com/download/ps2-save-builder/
+https://www.psx-place.com/resources/ps2-save-builder-by-vector.665/ 
+Alternate Link: https://www.ps2savetools.com/download/ps2-save-builder/
 
 Madden Xtreme DB Editor by elguapo
 
