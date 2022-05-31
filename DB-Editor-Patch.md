@@ -2,17 +2,17 @@ These patches are to be used at various parts of your dynasty save progress and 
 
 ## Tools Required:
 
-MyMC Memory Card Manager
+**MyMC Memory Card Manager**
 
 http://www.csclub.uwaterloo.ca:11068/mymc/
 
-PS2 Save Builder 0.8X
+**PS2 Save Builder 0.8X**
 
 https://www.psx-place.com/resources/ps2-save-builder-by-vector.665/ 
 
 Alternate Link: https://www.ps2savetools.com/download/ps2-save-builder/
 
-Madden Xtreme DB Editor by elguapo
+**Madden Xtreme DB Editor by elguapo**
 
 https://www.footballidiot.com/forum/viewtopic.php?t=21400
 
