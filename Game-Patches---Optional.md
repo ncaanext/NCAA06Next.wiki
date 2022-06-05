@@ -39,7 +39,7 @@ https://www.imgburn.com/index.php?act=download
 
 3. Open the new Virtual Disc drive. Copy the entire contents into the NCAA06 folder created in Step 2.
 
-4. Take the STRMDATA.DB file in this folder, and replace the file in "NCAA06" located in its DATA folder.
+4. Take the PATCH file(s) in this folder, and replace the file in "NCAA06" located in its DATA folder.  (PATCH files will vary depending on patch used)
 
 5. Now open ImgBurn.
 
