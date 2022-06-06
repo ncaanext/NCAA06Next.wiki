@@ -20,7 +20,6 @@ This mod updates the game with 2021 rosters, and updates the schedule generation
 This patch updates the Pontiac Drive Summary text to say All-State Drive Recap to go with the All-State sponsorship update. They are the official sponsor of NCAA Field Goals. This patch will work with all combinations of patches.
 
 
-
 # General Instructions
 
 These are general, generic instructions. Each patch has its own set of files that are based on these same instructions here.
@@ -52,3 +51,7 @@ https://www.imgburn.com/index.php?act=download
 9. Click through the prompts, choose a name for the ISO, and wait for the app to create a new ISO file.
 
 10. Now you can start PCSX2 with the new ISO created!
+
+## Installation Video
+
+https://www.youtube.com/watch?v=UNvoXcm4_64&ab_channel=Antdroid
