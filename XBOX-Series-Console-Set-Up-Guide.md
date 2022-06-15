@@ -12,3 +12,6 @@ There's 2 options for installing emulators (specifically PCSX2 in this instance)
 7. **Turn on Texture Replacements**: Edit the PCSX2.ini file under the inis folder to turn on texture replacements. I had to copy the file over to my machine, edit with notepad & save, then copy back over. Search for LoadTextureReplacements and change false to true.
 8. **Enjoy** 🙂 
 
+## Helpful links:
+* How to enable 2nd controller, and other PCSX2.ini tweaks: https://www.youtube.com/watch?v=JIo6FSKo4YA&t=6s
+* Dev Mode Guide: https://www.youtube.com/watch?v=cVwBS4eagF4&t=409s
