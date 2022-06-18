@@ -4,6 +4,7 @@ To start, you will need to download an Disc Burning tool. I prefer this free sof
 
 https://www.imgburn.com/index.php?act=download
 
+To avoid possible adware, use the Softpedia mirror link for downloading. 
 
 
 1. Find your NCAA 06 ISO file and double click it in Windows. This will create a new virtual drive.
