@@ -15,3 +15,6 @@ There's 2 options for installing emulators (specifically PCSX2 in this instance)
 ## Helpful links:
 * How to enable 2nd controller, and other PCSX2.ini tweaks: https://www.youtube.com/watch?v=JIo6FSKo4YA&t=6s
 * Dev Mode Guide: https://www.youtube.com/watch?v=cVwBS4eagF4&t=409s
+
+## Tips:
+* **Fix screen tearing**: Edit the PCSX2.ini file and update vsyncEnable to 1 instead of 0.
