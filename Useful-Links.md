@@ -22,7 +22,7 @@ Alternate Link: https://www.ps2savetools.com/download/ps2-save-builder/
 
 https://www.footballidiot.com/forum/viewtopic.php?t=21400
 
-**Madden Resource Editor Beta by StingRay86**
+**DAT File Replacer by jdhalfrack**
 
 https://footballidiot.com/forum/viewtopic.php?f=13&t=21906
 
