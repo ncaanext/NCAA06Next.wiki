@@ -24,7 +24,6 @@ https://www.footballidiot.com/forum/viewtopic.php?t=21400
 
 **DAT File Replacer by jdhalfrack**
 
-https://footballidiot.com/forum/viewtopic.php?f=13&t=21906
 
 ## NCAA SPECIFIC TOOLS/APPLICATIONS
 
