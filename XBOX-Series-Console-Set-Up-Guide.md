@@ -13,6 +13,7 @@ There's 2 options for installing emulators (specifically PCSX2 in this instance)
 8. **Enjoy** 🙂 
 
 ## Helpful links:
+* Video tutorial for setting up XBSX2 Emulator: https://www.youtube.com/watch?v=ZVQHdagP8j0
 * For PCSX2 UWU version, how to enable 2nd controller, and other PCSX2.ini tweaks: https://www.youtube.com/watch?v=JIo6FSKo4YA&t=6s
 * Updated Dev Mode Guide (as of 6/28/2022): https://youtu.be/_qnmacyWjO0
 
