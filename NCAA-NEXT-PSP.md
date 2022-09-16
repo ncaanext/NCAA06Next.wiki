@@ -6,7 +6,7 @@ NCAA NEXT PORTABLE is a port of NCAA 06 NEXT to NCAA 10 for PSP for the PPSSPP E
 
 # Downloads
 
-Texture Pack Link: https://drive.google.com/file/d/1qkiv2O2rVJoy_655vsIVIi3CD0Rja_vY/view?usp=sharing
+Texture Pack Link (v3): https://discord.com/channels/938236373113122826/940451978402725898/1020092074642645034
 
 Rosters Link: https://forums.operationsports.com/forums/ncaa-football-rosters/994499-ncaa-football-psp-2021-rosters.html
 
