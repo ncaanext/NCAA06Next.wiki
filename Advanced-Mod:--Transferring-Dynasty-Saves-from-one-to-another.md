@@ -2,7 +2,10 @@
 
 This is an advanced mod that helps users port their existing in-progress dynasty to a new one. The main use case would be to use this with our NCAA 06 NEXT Modernization Game with new conference structures. The idea of this is to export all the important data from the existing save, and then transfer it to a brand new save file. This works best if you create a save from your existing dynasty at the beginning of a new season. 
 
-THIS ONLY WORKS IF THE SAME TEAMS ARE IN THE OLD AND NEW DYNASTIES!
+THIS ONLY WORKS IF THE SAME TEAMS ARE IN THE OLD AND NEW DYNASTIES! If there are different teams the following things may need to be done and may be limited:
+-New teams wont have players to start, but will fill-in players in off-season.
+-Old teams will literally not be in your conference anymore
+-You will need to edit COCH database table so the new teams have coaches and old teams do not.
 
 # Software Required
 
