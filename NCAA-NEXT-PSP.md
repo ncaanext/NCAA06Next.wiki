@@ -4,6 +4,8 @@
 
 NCAA NEXT PORTABLE is a port of NCAA 06 NEXT to NCAA 10 for PSP for the PPSSPP Emulator! It is supported on all devices that can play PPSSPP.
 
+PSP Discord Server: https://discord.gg/DtfQFvm6d2
+
 # Downloads
 
 Texture Pack Link (v5): https://drive.google.com/file/d/1DQoz1SBmMTq0pXYr3WWz4Yvqy3nSXImZ/view?usp=sharing
