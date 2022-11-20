@@ -110,6 +110,6 @@ the UTID value is the trophy. In this case, Mt West is 8 and American is 5. The 
 
 You can change the Stadium (SGID) by looking up the stadium value in the STAD table.
 
-The rest of the values, you should just use what I have by default. 
+The rest of the values, you should just use what I have by default, unless you know what you're doing. 
 
 
