@@ -58,3 +58,58 @@ Since we are only updating independents here, there is no need to worry about sc
 
 # Added Conference Championship Games
 
+One of the new features in NCAA NEXT 23 v12.1 is the addition of 2 new bowl games. These are hidden by default, but allows users to add up to two more bowl games or conference championship games to the dynasty save file. This example will show you how to add the Mt West and American Conference Championship games to the Dynasty.
+
+First off, this only works if you have divisions set-up. In the NEXT mod, each G5 conference has 10 teams, so we will want to divide the conferences into 2 5-team divisions in this example. Choose how you want to set that up in advance!
+
+**Creation of Divisions**
+
+1. Open up your dynasty in DB Editor, and load the DIVI table.
+2. This table has the list of divisions (DGID) with their associated conferences (CGID).
+3. Right click in the table, and choose ADD RECORDS to add new divisions. You will need 2 per conference, and there's a max of 4 additional in this mod.
+4. After you do this, you will need to fill in the blank cells with values. You can use my example below as a guide to what to put here:
+
+![image](https://user-images.githubusercontent.com/24241868/202930842-afb8d689-f327-452b-9d63-9cb1cdbb1324.png)
+
+If you want to use different conferences, you can reference the CONF table for the CGID of each conference. By default:
+* American/Big East = 3
+* Conf USA = 4
+* MAC = 7
+* Mt West = 9
+* Sun Belt = 13
+* WAC = 14
+
+5. Save.
+
+**Editing Teams Database**
+
+The next step is to change the division values for each team. 
+
+1. Go to TEAM table.
+2. Hopefully you have written down your division layout for each team by now, and its referenced DGID division number.
+3. Now you will find each team name in the TEAM table, and go to the DGID column, and change the DGID value from "15" to the appropriate DGID value you are customizing from above.
+4. Once you are done, check it twice, and then save!
+
+**Adding the Bowl Games**
+
+The final step is to add the conference championship games to the database! To do this go to the BOWL table.
+
+1. Go to BOWL table. Its the very first database in the save.
+2. Right click and add one or two records, depending on how many championship games you want to add.
+3. Use my image below for help on the values to input.
+
+![image](https://user-images.githubusercontent.com/24241868/202930637-dd358771-25f5-405a-ab99-c5728e5b48c9.png)
+
+For reference:
+
+BCI1 and BCI2 is the conference ID. That is why 3 and 9 are used. Leave BCR2 as 1. That is the conference ranking value. You want the two division winners to play so leave it at 1. 
+
+the UTID value is the trophy. In this case, Mt West is 8 and American is 5. The table below is reference:
+
+![image](https://user-images.githubusercontent.com/24241868/202931159-d91accfc-a43e-4151-9ace-c843a3580bfe.png)
+
+You can change the Stadium (SGID) by looking up the stadium value in the STAD table.
+
+The rest of the values, you should just use what I have by default. 
+
+
