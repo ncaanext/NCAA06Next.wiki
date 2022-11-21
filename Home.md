@@ -1,4 +1,6 @@
-Welcome to the **NCAA Football 06 Next** wiki!https://github.com/h4wduk3n/NCAA06Next/wiki/_new
+Welcome to the **NCAA Football 06 Next** wiki!
+
+https://github.com/h4wduk3n/NCAA06Next/wiki/_new
 
 Please use the links on the right-hand side for guides and tips!
 
