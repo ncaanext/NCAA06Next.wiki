@@ -114,3 +114,20 @@ You can change the Stadium (SGID) by looking up the stadium value in the STAD ta
 The rest of the values, you should just use what I have by default, unless you know what you're doing. 
 
 
+# Adding the Oregon Duck Mascot to Existing Saves
+
+Open up your save in DB Editor.
+Locate the TEAM table database.
+Find Oregon, and then go to the column called MSID. Change the value from 255 to 5.
+Miami will share this mascot. If you don't want Miami to look like The Duck, you can remove the textures in Mascot folder, or change their MSID to 255.
+
+# Stadium Cannons Animation
+
+This is included in the mod for new games and dynasties. If you have an existing dynasty, you can remove it by opening up your save in DB Editor.
+Go to STAD table.
+Export to CSV.
+Open up the CSV, and go to the 3rd or 4th column called STCA.
+Change every value in this column to 0.
+Save, and then reimport into the STAD Table in DB Editor.
+Save.
+
