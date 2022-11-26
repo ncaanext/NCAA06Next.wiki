@@ -2,6 +2,7 @@ This page will discuss how to modify existing Dynasty Saves for added new featur
 
 This page assumes users have a basic or good knowledge of DB Editing save files. You will need Madden Xtreme DB Editor to perform this activity. If your saves are within *.ps2 files, you will also need MyMC to extract saves. It's recommended to use Memory Card Folders within your emulator for ease of editing in the future.
 
+Please perform these mod changes AFTER the national championship game but BEFORE entering the off-season. This is the most sure-fire time in a dynasty to make the mods work without issues.
 
 # Expanded Transfer Activity
 
