@@ -57,11 +57,15 @@ The next step is to align teams to the conferences.
 Since we are only updating independents here, there is no need to worry about scheduling conflicts, so you are now ready to load your save file up in the game and continue to play!
 
 
-# Added Conference Championship Games
+# Added Conference Championship Games  **UPDATED Dec 8, 2022**
 
 One of the new features in NCAA NEXT 23 v12.1 is the addition of 2 new bowl games. These are hidden by default, but allows users to add up to two more bowl games or conference championship games to the dynasty save file. This example will show you how to add the Mt West and American Conference Championship games to the Dynasty.
 
 First off, this only works if you have divisions set-up. In the NEXT mod, each G5 conference has 10 teams, so we will want to divide the conferences into 2 5-team divisions in this example. Choose how you want to set that up in advance!
+
+**NEW UPDATE** 
+
+Unfortunately through my own playing, I did discover a bug I did not see previously because I was running a college football playoff scenario. If you don't use Playoffs, there is a scheduling bug that will occur if you do this to the first two bowl games (BIDX 0 and 1). The last two championship game home teams will auto schedule to these bowls too, along with their normal bowl game! To circumvent this, you need to delete the two rows with BIDX 0 and BIDX 1 completely. This will shrink the bowl portion of the season down by 2 games, but its a trade-off you have to consider. You can choose any 2 bowls to remove, but make sure BIDX 0 and 1 are the ones removed, and you renumber accordingly.
 
 **Creation of Divisions**
 
