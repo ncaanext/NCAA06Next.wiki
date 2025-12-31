@@ -8,7 +8,8 @@ PSP Discord Server: https://discord.gg/DtfQFvm6d2
 
 # Downloads
 
-Texture Pack Link (v6): https://mega.nz/file/jr4XnAiT#NLlwt3WA7zo_z7VtE7a6n7l82-IZDnpZBeh_Uocfk7U
+Texture Pack Link (v6): LINK IS DEAD. THIS IS NO LONGER PART OF THE NCAA NEXT TEAM.
+***
 
 Rosters Link: https://forums.operationsports.com/forums/ncaa-football-rosters/994499-ncaa-football-psp-2021-rosters.html
 
